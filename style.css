@@ -147,3 +147,11 @@ ul li a:hover {
     font-size: 14px;
     color: #cccccc;
 }
+.foto-sobre {
+  width: 220px; /* Tamanho pequeno (diminua para 150px se quiser menor ainda) */
+  height: auto; /* Mantém a proporção original */
+  display: block; /* Garante que a imagem fique na própria linha */
+  margin: 20px auto 20px 20px; /* Empurra a foto totalmente para o canto esquerdo com um pequeno respiro */
+  border-radius: 10px;
+}
+
