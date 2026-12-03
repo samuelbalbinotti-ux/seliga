@@ -10,7 +10,7 @@ header{
 background-color: #424e61;
 color: white;
 width: 100%;
-padding: 20px;
+padding: 15px 30px;
 }
 .cabecalho-itens{
 max-width: 1980px;
@@ -20,8 +20,10 @@ align-items: center;
 justify-content: space-between;
 }
 .cabecalho_imagem{
-width: 60px;
-height: auto;
+width: 110px;
+height: 110px;
+object-fit: cover;
+border-radius: 12px;
 }
 .titulo_site{
 padding: 20px;
@@ -32,41 +34,18 @@ font-size: 30px;
 .sociais{
 display: flex;
 justify-content: flex-end;
-width: 25%;
-padding-right: 30px;
+width: 110px;
 }
 .banner1{
 display: flex;
 justify-content: center;
 }
 .estudante_titulo{
-padding: 40px 20px 20px 20px;
+padding: 40px 20px 10px 20px;
 text-align: center;
 }
-.sobre-conteudo{
-display: flex;
-align-items: center;
-justify-content: flex-start;
-gap: 30px;
-padding: 10px 40px;
-}
-.foto-sobre {
-width: 200px;
-height: 200px;
-object-fit: cover;
-display: block;
-margin: 0;
-border-radius: 12px;
-}
-.sobre-texto{
-text-align: left;
-}
-.sobre-texto .estudante-nome{
-text-align: left;
-margin-bottom: 10px;
-}
 .sobre-icones{
-margin-top: 12px;
+margin-top: 15px;
 }
 .estudante-nome{
 text-align: center;
@@ -77,11 +56,15 @@ width: 120px;
 }
 .estudante-icone{
 width: 38px;
-padding: 4px 8px 4px 0;
+padding: 4px 8px;
 }
 .estudante{
-background-color: #faae43;
+background-color: #d32f2f;
+color: #ffffff;
 padding: 24px 0;
+}
+.estudante a{
+color: #ffffff;
 }
 .estudante-div{
 text-align: center;
@@ -136,7 +119,7 @@ justify-content: center;
 align-items: center;
 min-height: 75vh;
 padding: 20px;
-background-color: #121212;
+background-color: #d32f2f;
 }
 #enduro-container {
 text-align: center;
@@ -154,5 +137,12 @@ margin: 0 auto;
 .controles-info {
 margin-top: 12px;
 font-size: 14px;
-color: #cccccc;
+color: #ffffff;
+}
+.foto-sobre {
+width: 110px;
+height: 110px;
+object-fit: cover;
+display: block;
+border-radius: 12px;
 }
