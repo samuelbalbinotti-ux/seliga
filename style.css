@@ -60,11 +60,8 @@ padding: 4px 8px;
 }
 .estudante{
 background-color: #d32f2f;
-color: #ffffff;
+color: white;
 padding: 24px 0;
-}
-.estudante a{
-color: #ffffff;
 }
 .estudante-div{
 text-align: center;
@@ -119,7 +116,7 @@ justify-content: center;
 align-items: center;
 min-height: 75vh;
 padding: 20px;
-background-color: #d32f2f;
+background-color: #121212;
 }
 #enduro-container {
 text-align: center;
@@ -137,7 +134,7 @@ margin: 0 auto;
 .controles-info {
 margin-top: 12px;
 font-size: 14px;
-color: #ffffff;
+color: #cccccc;
 }
 .foto-sobre {
 width: 110px;
