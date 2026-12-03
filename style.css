@@ -96,6 +96,8 @@ margin: 0;
 padding: 0;
 overflow: hidden;
 background-color: #333333;
+display: flex;
+flex-wrap: wrap;
 }
 ul li {
 float: left;
